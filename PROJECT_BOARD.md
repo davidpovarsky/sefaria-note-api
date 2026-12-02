@@ -22,6 +22,9 @@ Things worth testing or researching before deciding whether to implement them.
 
 ## Open Questions
 
+- Before integration, provision an authorized Sefaria API key and independent proxy bearer token, update callers, and verify the live notes contract in the intended deployment. No live account operation was performed in PRO-01.
+- Rotate the previously embedded account credentials through the owner's credential workflow; assess historical exposure without deleting source history.
+
 Important unresolved questions or uncertainties.
 
 ## Planned / Todo
@@ -33,6 +36,8 @@ Use Markdown checkboxes where useful:
 - [ ] Example item
 
 ## Done
+
+- [x] 2026-12-02 PRO-01 isolated repair: removed inline credentials and import-time login, restored executable startup, used supported API-key/form JSON notes submission, and added fail-closed caller authentication and bounded upstream error handling. Offline evidence and deployment limits are recorded in README and tests.
 
 Completed items that are still useful to retain because they document an important decision, discovery, or implementation.
 

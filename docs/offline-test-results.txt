@@ -1,0 +1,21 @@
+test_authorized_request_uses_valid_json_and_supported_api_key (test_app.NoteProxyTests.test_authorized_request_uses_valid_json_and_supported_api_key) ... ok
+test_configuration_fails_closed_before_any_upstream_call (test_app.NoteProxyTests.test_configuration_fails_closed_before_any_upstream_call) ... ok
+test_connection_failure_is_not_retried_or_exposed (test_app.NoteProxyTests.test_connection_failure_is_not_retried_or_exposed) ... ok
+test_each_request_uses_a_fresh_session (test_app.NoteProxyTests.test_each_request_uses_a_fresh_session) ... ok
+test_http_200_error_invalid_json_and_wrong_shape_fail_closed (test_app.NoteProxyTests.test_http_200_error_invalid_json_and_wrong_shape_fail_closed) ... ok
+test_import_performs_no_network_and_health_is_available (test_app.NoteProxyTests.test_import_performs_no_network_and_health_is_available) ... ok
+test_invalid_text_and_refs_are_rejected (test_app.NoteProxyTests.test_invalid_text_and_refs_are_rejected) ... ok
+test_non_object_and_malformed_json_are_rejected (test_app.NoteProxyTests.test_non_object_and_malformed_json_are_rejected) ... ok
+test_private_flag_is_not_overridden_by_caller (test_app.NoteProxyTests.test_private_flag_is_not_overridden_by_caller) ... ok
+test_python_entrypoint_runs_without_login_or_debug (test_app.NoteProxyTests.test_python_entrypoint_runs_without_login_or_debug) ... ok
+test_request_body_limit_rejects_before_upstream (test_app.NoteProxyTests.test_request_body_limit_rejects_before_upstream) ... ok
+test_response_body_limit_closes_response (test_app.NoteProxyTests.test_response_body_limit_closes_response) ... ok
+test_success_status_preserves_endpoint_contract (test_app.NoteProxyTests.test_success_status_preserves_endpoint_contract) ... ok
+test_timeout_is_bounded_and_never_retried (test_app.NoteProxyTests.test_timeout_is_bounded_and_never_retried) ... ok
+test_unauthorized_requests_never_reach_upstream (test_app.NoteProxyTests.test_unauthorized_requests_never_reach_upstream) ... ok
+test_upstream_redirect_and_errors_are_not_followed_or_exposed (test_app.NoteProxyTests.test_upstream_redirect_and_errors_are_not_followed_or_exposed) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.077s
+
+OK
